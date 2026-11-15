@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "project": "lead-response-desk",
+  "settings": {
+    "currency": "USD",
+    "targetDays": 1
+  },
+  "records": [
+    {
+      "id": "lead-1",
+      "name": "Maple Studio",
+      "email": "buyer@example.com",
+      "owner": "Amina",
+      "received": "2026-11-10",
+      "contacted": "",
+      "status": "new",
+      "amount": 2400
+    },
+    {
+      "id": "lead-2",
+      "name": "River Foods",
+      "email": "team@example.com",
+      "owner": "Bilal",
+      "received": "2026-11-14",
+      "contacted": "2026-11-14",
+      "status": "qualified",
+      "amount": 6000
+    }
+  ]
+}
